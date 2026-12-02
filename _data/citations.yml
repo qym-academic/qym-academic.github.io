@@ -1,8 +1,8 @@
 metadata:
-  citedby: 1916
-  citedby_display: 1,916
+  citedby: 1920
+  citedby_display: 1,920
   hindex: 26
-  last_updated: '2026-11-27'
+  last_updated: '2026-12-02'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 22
@@ -21,7 +21,7 @@ papers:
     title: Near-perfect nonreciprocal radiation with a 0.3 T magnetic field for near normal incidence
     year: '2025'
   1UvIUrEAAAAJ:3s1wT3WcHBgC:
-    citations: 0
+    citations: 1
     title: Thermally tunable dual-channel ultra-high-Q absorber in a hybrid grating-photonic crystal
     year: '2026'
   1UvIUrEAAAAJ:4DMP91E08xMC:
@@ -73,7 +73,7 @@ papers:
     title: Strong coupling of excitons in patterned few-layer WS2 with guided mode and bound state in the continuum
     year: '2022'
   1UvIUrEAAAAJ:IjCSPb-OGe4C:
-    citations: 149
+    citations: 150
     title: Tailoring anisotropic perfect absorption in monolayer black phosphorus by critical coupling at terahertz frequencies
     year: '2018'
   1UvIUrEAAAAJ:JV2RwH3_ST0C:
@@ -149,7 +149,7 @@ papers:
     title: Dual-band total absorption via guided-mode resonance in a monolayer MoS2 covered dielectric grating structure
     year: '2018'
   1UvIUrEAAAAJ:YFjsv_pBGBYC:
-    citations: 5
+    citations: 6
     title: Wide-angle ultrabroadband absorption in black phosphorus/dielectric multilayer anisotropic metamaterials
     year: '2024'
   1UvIUrEAAAAJ:YOwf2qJgpHMC:
@@ -184,6 +184,10 @@ papers:
     citations: 14
     title: Strong multi-band nonreciprocal radiation with Fibonacci multilayer involving Weyl semimetal
     year: '2023'
+  1UvIUrEAAAAJ:bFI3QPDXJZMC:
+    citations: 0
+    title: Mode classification and reflection cancellation in a planar hBN photonic resonator
+    year: '2026'
   1UvIUrEAAAAJ:cFHS6HbyZ2cC:
     citations: 1
     title: Spectrally Tunable Metasurface for Multiband Nonreciprocal Thermal Radiation at Near-Normal Incidence
@@ -257,7 +261,7 @@ papers:
     title: The enhancement of nonreciprocal radiation for light near to normal incidence with double-layer grating
     year: '2023'
   1UvIUrEAAAAJ:rO6llkc54NcC:
-    citations: 1
+    citations: 2
     title: Independently tunable dual-band near-infrared absorber based on borophene and Tamm plasmons
     year: '2026'
   1UvIUrEAAAAJ:u-x6o8ySG0sC:

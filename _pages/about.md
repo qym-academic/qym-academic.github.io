@@ -140,6 +140,7 @@ latest_posts:
       <li>《Photonics》青年编委（2026）</li>
       <li>《Optics and Photonics Research》青年编委（2026）</li>
       <li>Best Oral Presentation Award（2026）</li>
+      <li>Wiley中国高贡献作者奖（2026 Q2）</li>
       <li>World's Top 2% Scientists, Elsevier & Stanford University（2025 & 2026）</li>
       <li>江苏省科协青年托举人才（2024）</li>
       <li>南京邮电大学华礼创新拔尖人才（2025）</li>

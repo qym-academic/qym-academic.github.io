@@ -1,8 +1,8 @@
 metadata:
-  citedby: 1920
-  citedby_display: 1,920
+  citedby: 1925
+  citedby_display: 1,925
   hindex: 26
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-04'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 22
@@ -41,7 +41,7 @@ papers:
     title: 'Strong coupling in two-dimensional materials-based nanostructures: a review'
     year: '2022'
   1UvIUrEAAAAJ:70eg2SAEIzsC:
-    citations: 25
+    citations: 26
     title: Mid-infrared broadband nonreciprocal thermal radiation involving patterned Weyl semimetal
     year: '2025'
   1UvIUrEAAAAJ:9ZlFYXVOiuMC:
@@ -177,7 +177,7 @@ papers:
     title: A multi-band nonreciprocal thermal emitter involving a Weyl semimetal with a Thue-Morse multilayer
     year: '2023'
   1UvIUrEAAAAJ:aqlVkmm33-oC:
-    citations: 106
+    citations: 107
     title: Transmission-reflection controls and polarization controls of electromagnetic holograms by a reconfigurable anisotropic digital coding metasurface
     year: '2020'
   1UvIUrEAAAAJ:bEWYMUwI8FkC:
@@ -189,7 +189,7 @@ papers:
     title: Mode classification and reflection cancellation in a planar hBN photonic resonator
     year: '2026'
   1UvIUrEAAAAJ:cFHS6HbyZ2cC:
-    citations: 1
+    citations: 2
     title: Spectrally Tunable Metasurface for Multiband Nonreciprocal Thermal Radiation at Near-Normal Incidence
     year: '2026'
   1UvIUrEAAAAJ:dfsIfKJdRG4C:
@@ -209,7 +209,7 @@ papers:
     title: Reciprocal Asymmetric Transmission in Directionally Metallized Silica Nanogratings With Broken Lateral Mirror Symmetry
     year: '2026'
   1UvIUrEAAAAJ:hC7cP41nSMkC:
-    citations: 61
+    citations: 62
     title: Strong nonreciprocal radiation with topological photonic crystal heterostructure
     year: '2022'
   1UvIUrEAAAAJ:hFOr9nPyWt4C:
@@ -233,7 +233,7 @@ papers:
     title: Mid-infrared strong nonreciprocal thermal radiation with extremely small applied magnetic field
     year: '2025'
   1UvIUrEAAAAJ:ldfaerwXgEUC:
-    citations: 2
+    citations: 3
     title: Broadband Absorption in Mid-Infrared via Trapezoidal Gratings Made of Anisotropic Metamaterial
     year: '2025'
   1UvIUrEAAAAJ:mB3voiENLucC:

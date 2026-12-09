@@ -2,7 +2,7 @@ metadata:
   citedby: 1927
   citedby_display: 1,927
   hindex: 26
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-09'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 22
@@ -176,6 +176,10 @@ papers:
     citations: 22
     title: A multi-band nonreciprocal thermal emitter involving a Weyl semimetal with a Thue-Morse multilayer
     year: '2023'
+  1UvIUrEAAAAJ:_xSYboBqXhAC:
+    citations: 0
+    title: Phase-change control of dissipation channels and spectral selectivity in a plasmonic structure
+    year: '2026'
   1UvIUrEAAAAJ:aqlVkmm33-oC:
     citations: 107
     title: Transmission-reflection controls and polarization controls of electromagnetic holograms by a reconfigurable anisotropic digital coding metasurface

@@ -106,6 +106,7 @@ description: 期刊论文、会议论文与授权专利
 
 ### 2026
 
+- **[66]** Wu J.#\*; <strong>Qing Y. M.#*</strong>; Near-Complete Transverse Magneto-Optical Kerr Effect in an ENZ-Assisted Planar Multilayer for Refractive-Index Sensing. _Measurement_, 2026, Accepted.
 - **[65]** Wu J.; <strong>Qing Y. M.*</strong>; Mode classification and reflection cancellation in a planar hBN photonic resonator. _Physica Scripta_, 2026, 101 (48), 485505. [论文链接](https://doi.org/10.1088/1402-4896/aec742)
 - **[64]** Jiang Z.; <strong>Qing Y. M.*</strong>; Zhang X.; Ye H.; Zhou Z.; Gao J.; Yang Z.; Wu J.; Phase-change control of dissipation channels and spectral selectivity in a plasmonic structure. _Applied Optics_, 2026, 65 (35), 12508–12517. [论文链接](https://doi.org/10.1364/AO.621171)
 - **[63]** <strong>Qing Y. M.*</strong>; Shen Y.; Murai S.; Tanaka K.; Okamoto K.; Symmetry Breaking Enables Direction-Selective Power Routing Between Diffraction and Dissipation in Obliquely Metallized Opaque Metagratings. _Laser & Photonics Reviews_, 2026, e72094. <span class="publication-badge">(Front Cover)</span> [论文链接](https://doi.org/10.1002/lpor.72094) <!-- scholar:1UvIUrEAAAAJ:f2IySw72cVMC -->

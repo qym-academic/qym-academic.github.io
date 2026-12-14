@@ -1,15 +1,15 @@
 metadata:
-  citedby: 1927
-  citedby_display: 1,927
+  citedby: 1936
+  citedby_display: 1,936
   hindex: 26
-  last_updated: '2026-12-09'
+  last_updated: '2026-12-14'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 22
     title: 'Tale of Two Resonances: Waveguide-Plasmon Coupling and High Q-Factor Engineering on the Nanoscale'
     year: '2023'
   1UvIUrEAAAAJ:0EnyYjriUFMC:
-    citations: 75
+    citations: 76
     title: Theoretical Analysis of Tunable Multimode Coupling in a Grating-Assisted Double-Layer Graphene Plasmonic System
     year: '2019'
   1UvIUrEAAAAJ:2P1L_qKh6hAC:
@@ -17,11 +17,11 @@ papers:
     title: 'Responsive cellulose nanocrystal-based liquid crystals: From structural color manipulation to applications'
     year: '2025'
   1UvIUrEAAAAJ:35N4QoGY0k4C:
-    citations: 16
+    citations: 17
     title: Near-perfect nonreciprocal radiation with a 0.3 T magnetic field for near normal incidence
     year: '2025'
   1UvIUrEAAAAJ:3s1wT3WcHBgC:
-    citations: 1
+    citations: 2
     title: Thermally tunable dual-channel ultra-high-Q absorber in a hybrid grating-photonic crystal
     year: '2026'
   1UvIUrEAAAAJ:4DMP91E08xMC:
@@ -61,11 +61,11 @@ papers:
     title: Polarization-dependent near-field coupling and far-field harmonic modulation in a graphene-based plasmonic nanostructure
     year: '2024'
   1UvIUrEAAAAJ:HDshCWvjkbEC:
-    citations: 90
+    citations: 91
     title: Wide-angle and broadband nonreciprocal thermal emitter with cascaded dielectric and Weyl semimetal grating structure
     year: '2023'
   1UvIUrEAAAAJ:HoB7MX3m0LUC:
-    citations: 10
+    citations: 11
     title: "Tunable small-angle nonreciprocal radiation and broadband absorption in a GST\u2013Weyl semimetal resonant structure"
     year: '2026'
   1UvIUrEAAAAJ:IWHjjKOFINEC:
@@ -205,11 +205,11 @@ papers:
     title: Tunable near-perfect nonreciprocal radiation with Weyl semimetal and graphene
     year: '2023'
   1UvIUrEAAAAJ:f2IySw72cVMC:
-    citations: 0
+    citations: 1
     title: "Symmetry Breaking Enables Direction\u2010Selective Power Routing Between Diffraction and Dissipation in Obliquely Metallized Opaque Metagratings"
     year: '2026'
   1UvIUrEAAAAJ:fPk4N6BV_jEC:
-    citations: 3
+    citations: 4
     title: Reciprocal Asymmetric Transmission in Directionally Metallized Silica Nanogratings With Broken Lateral Mirror Symmetry
     year: '2026'
   1UvIUrEAAAAJ:hC7cP41nSMkC:
@@ -277,7 +277,7 @@ papers:
     title: Tunable dual-band perfect metamaterial absorber based on a graphene-SiC hybrid system by multiple resonance modes
     year: '2019'
   1UvIUrEAAAAJ:u_35RYKgDlwC:
-    citations: 7
+    citations: 8
     title: "Reconfigurable Giant Nonreciprocity at Near\u2010Normal Incidence via Phase\u2010Change Magneto\u2010Optical Metagratings"
     year: '2026'
   1UvIUrEAAAAJ:ufrVoPGSRksC:
@@ -285,7 +285,7 @@ papers:
     title: Angle-insensitive dual-functional resonators combining cavity mode resonance and magnetic resonance
     year: '2019'
   1UvIUrEAAAAJ:vV6vV6tmYwMC:
-    citations: 31
+    citations: 32
     title: Dynamic modulation of dual-band nonreciprocal radiation in a graphene-Weyl semimetal plasmonic structure
     year: '2025'
   1UvIUrEAAAAJ:yD5IFk8b50cC:

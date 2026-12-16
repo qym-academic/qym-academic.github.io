@@ -1,8 +1,8 @@
 metadata:
-  citedby: 1936
-  citedby_display: 1,936
+  citedby: 1940
+  citedby_display: 1,940
   hindex: 26
-  last_updated: '2026-12-14'
+  last_updated: '2026-12-16'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 22
@@ -13,7 +13,7 @@ papers:
     title: Theoretical Analysis of Tunable Multimode Coupling in a Grating-Assisted Double-Layer Graphene Plasmonic System
     year: '2019'
   1UvIUrEAAAAJ:2P1L_qKh6hAC:
-    citations: 41
+    citations: 42
     title: 'Responsive cellulose nanocrystal-based liquid crystals: From structural color manipulation to applications'
     year: '2025'
   1UvIUrEAAAAJ:35N4QoGY0k4C:
@@ -41,7 +41,7 @@ papers:
     title: 'Strong coupling in two-dimensional materials-based nanostructures: a review'
     year: '2022'
   1UvIUrEAAAAJ:70eg2SAEIzsC:
-    citations: 27
+    citations: 29
     title: Mid-infrared broadband nonreciprocal thermal radiation involving patterned Weyl semimetal
     year: '2025'
   1UvIUrEAAAAJ:9ZlFYXVOiuMC:
@@ -61,7 +61,7 @@ papers:
     title: Polarization-dependent near-field coupling and far-field harmonic modulation in a graphene-based plasmonic nanostructure
     year: '2024'
   1UvIUrEAAAAJ:HDshCWvjkbEC:
-    citations: 91
+    citations: 92
     title: Wide-angle and broadband nonreciprocal thermal emitter with cascaded dielectric and Weyl semimetal grating structure
     year: '2023'
   1UvIUrEAAAAJ:HoB7MX3m0LUC:

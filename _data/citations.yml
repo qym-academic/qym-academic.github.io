@@ -1,11 +1,11 @@
 metadata:
-  citedby: 1940
-  citedby_display: 1,940
+  citedby: 1945
+  citedby_display: 1,945
   hindex: 26
-  last_updated: '2026-12-16'
+  last_updated: '2026-12-21'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
-    citations: 22
+    citations: 23
     title: 'Tale of Two Resonances: Waveguide-Plasmon Coupling and High Q-Factor Engineering on the Nanoscale'
     year: '2023'
   1UvIUrEAAAAJ:0EnyYjriUFMC:
@@ -105,7 +105,7 @@ papers:
     title: A generalized method for calculating plasmoelectric potential in non-Mie-resonant plasmonic systems
     year: '2022'
   1UvIUrEAAAAJ:MXK_kJrjxJIC:
-    citations: 20
+    citations: 21
     title: Strong coupling between excitons and guided modes in WS2-based nanostructures
     year: '2020'
   1UvIUrEAAAAJ:NMxIlDl6LWMC:
@@ -149,7 +149,7 @@ papers:
     title: Dual-band total absorption via guided-mode resonance in a monolayer MoS2 covered dielectric grating structure
     year: '2018'
   1UvIUrEAAAAJ:YFjsv_pBGBYC:
-    citations: 6
+    citations: 7
     title: Wide-angle ultrabroadband absorption in black phosphorus/dielectric multilayer anisotropic metamaterials
     year: '2024'
   1UvIUrEAAAAJ:YOwf2qJgpHMC:
@@ -257,7 +257,7 @@ papers:
     title: Dynamic beam scanning and polarization manipulation based on a dual-circularly polarized programmable metasurface
     year: '2026'
   1UvIUrEAAAAJ:qUcmZB5y_30C:
-    citations: 18
+    citations: 19
     title: Near perfect TMOKE in photonic crystal structures for sensing devices with high figure of merit
     year: '2022'
   1UvIUrEAAAAJ:r0BpntZqJG4C:
@@ -269,7 +269,7 @@ papers:
     title: Independently tunable dual-band near-infrared absorber based on borophene and Tamm plasmons
     year: '2026'
   1UvIUrEAAAAJ:u-x6o8ySG0sC:
-    citations: 55
+    citations: 56
     title: Strong coupling between magnetic plasmons and surface plasmons in a black phosphorus-spacer-metallic grating hybrid system
     year: '2018'
   1UvIUrEAAAAJ:u5HHmVD_uO8C:

@@ -1,8 +1,8 @@
 metadata:
-  citedby: 1945
-  citedby_display: 1,945
+  citedby: 1949
+  citedby_display: 1,949
   hindex: 26
-  last_updated: '2026-12-23'
+  last_updated: '2026-12-25'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 23
@@ -25,7 +25,7 @@ papers:
     title: Thermally tunable dual-channel ultra-high-Q absorber in a hybrid grating-photonic crystal
     year: '2026'
   1UvIUrEAAAAJ:4DMP91E08xMC:
-    citations: 31
+    citations: 32
     title: Tailoring total absorption in a graphene monolayer covered subwavelength multilayer dielectric grating structure at near-infrared frequencies
     year: '2017'
   1UvIUrEAAAAJ:4JMBOYKVnBMC:
@@ -173,7 +173,7 @@ papers:
     title: Tailoring Strong Multimode Interaction in a Graphene-based Coupled Plasmonic System
     year: '2020'
   1UvIUrEAAAAJ:_FxGoFyzp5QC:
-    citations: 84
+    citations: 85
     title: Flexible control of light trapping and localization in a hybrid Tamm plasmonic system
     year: '2019'
   1UvIUrEAAAAJ:_Qo2XoVZTnwC:
@@ -261,7 +261,7 @@ papers:
     title: Dynamic beam scanning and polarization manipulation based on a dual-circularly polarized programmable metasurface
     year: '2026'
   1UvIUrEAAAAJ:qUcmZB5y_30C:
-    citations: 19
+    citations: 20
     title: Near perfect TMOKE in photonic crystal structures for sensing devices with high figure of merit
     year: '2022'
   1UvIUrEAAAAJ:r0BpntZqJG4C:
@@ -273,7 +273,7 @@ papers:
     title: Independently tunable dual-band near-infrared absorber based on borophene and Tamm plasmons
     year: '2026'
   1UvIUrEAAAAJ:u-x6o8ySG0sC:
-    citations: 56
+    citations: 55
     title: Strong coupling between magnetic plasmons and surface plasmons in a black phosphorus-spacer-metallic grating hybrid system
     year: '2018'
   1UvIUrEAAAAJ:u5HHmVD_uO8C:
@@ -281,7 +281,7 @@ papers:
     title: Tunable dual-band perfect metamaterial absorber based on a graphene-SiC hybrid system by multiple resonance modes
     year: '2019'
   1UvIUrEAAAAJ:u_35RYKgDlwC:
-    citations: 8
+    citations: 9
     title: "Reconfigurable Giant Nonreciprocity at Near\u2010Normal Incidence via Phase\u2010Change Magneto\u2010Optical Metagratings"
     year: '2026'
   1UvIUrEAAAAJ:ufrVoPGSRksC:
@@ -297,6 +297,6 @@ papers:
     title: Scalable Circularly Polarized Decoupling of Compact Arrays Using Rotation-and Mirror-Symmetric Defected Ground Structures
     year: '2026'
   1UvIUrEAAAAJ:zA6iFVUQeVQC:
-    citations: 2
+    citations: 3
     title: A Nile Red-Assisted Colorimetric and SERS Dual-Mode Strategy for the Rapid and Highly Sensitive Detection of Nanoplastics
     year: '2026'

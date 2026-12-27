@@ -1,8 +1,8 @@
 metadata:
-  citedby: 1949
-  citedby_display: 1,949
+  citedby: 1956
+  citedby_display: 1,956
   hindex: 26
-  last_updated: '2026-12-25'
+  last_updated: '2026-12-28'
 papers:
   1UvIUrEAAAAJ:-f6ydRqryjwC:
     citations: 23
@@ -49,7 +49,7 @@ papers:
     title: "Electromagnetic Diffusion and Encryption Holography Integration Based on Reflection\u2013Transmission Reconfigurable Digital Coding Metasurface"
     year: '2022'
   1UvIUrEAAAAJ:BqipwSGYUEgC:
-    citations: 9
+    citations: 10
     title: Strong nonreciprocity for transverse electric and dual-polarization wave with all dielectric structure
     year: '2024'
   1UvIUrEAAAAJ:D03iK_w7-QYC:
@@ -65,7 +65,7 @@ papers:
     title: Polarization-dependent near-field coupling and far-field harmonic modulation in a graphene-based plasmonic nanostructure
     year: '2024'
   1UvIUrEAAAAJ:HDshCWvjkbEC:
-    citations: 92
+    citations: 93
     title: Wide-angle and broadband nonreciprocal thermal emitter with cascaded dielectric and Weyl semimetal grating structure
     year: '2023'
   1UvIUrEAAAAJ:HoB7MX3m0LUC:
@@ -81,11 +81,11 @@ papers:
     title: Tailoring anisotropic perfect absorption in monolayer black phosphorus by critical coupling at terahertz frequencies
     year: '2018'
   1UvIUrEAAAAJ:JV2RwH3_ST0C:
-    citations: 35
+    citations: 36
     title: The enhanced nonreciprocal radiation in a grating structure containing a Weyl semimetal film under conical incidence
     year: '2024'
   1UvIUrEAAAAJ:J_g5lzvAfSwC:
-    citations: 35
+    citations: 36
     title: "Dynamic modulation of nonreciprocal absorption in a graphene\u2013InAs hybrid structure under low magnetic field and small incident angles"
     year: '2025'
   1UvIUrEAAAAJ:KlAtU1dfN6UC:
@@ -113,7 +113,7 @@ papers:
     title: Strong coupling between excitons and guided modes in WS2-based nanostructures
     year: '2020'
   1UvIUrEAAAAJ:NMxIlDl6LWMC:
-    citations: 16
+    citations: 17
     title: Tunable wide-angle dual-channel nonreciprocal radiation in a hybrid graphene-Weyl semimetal structure
     year: '2024'
   1UvIUrEAAAAJ:O3NaXMp0MMsC:
@@ -241,7 +241,7 @@ papers:
     title: Mid-infrared strong nonreciprocal thermal radiation with extremely small applied magnetic field
     year: '2025'
   1UvIUrEAAAAJ:ldfaerwXgEUC:
-    citations: 3
+    citations: 4
     title: Broadband Absorption in Mid-Infrared via Trapezoidal Gratings Made of Anisotropic Metamaterial
     year: '2025'
   1UvIUrEAAAAJ:mB3voiENLucC:
@@ -273,7 +273,7 @@ papers:
     title: Independently tunable dual-band near-infrared absorber based on borophene and Tamm plasmons
     year: '2026'
   1UvIUrEAAAAJ:u-x6o8ySG0sC:
-    citations: 55
+    citations: 56
     title: Strong coupling between magnetic plasmons and surface plasmons in a black phosphorus-spacer-metallic grating hybrid system
     year: '2018'
   1UvIUrEAAAAJ:u5HHmVD_uO8C:
